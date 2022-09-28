@@ -1,0 +1,2 @@
+    O jogo se passa no mundo encantado das fadas, onde tem magia, poções, animais amaldiçoados, ogros, trolls do mal e uma fada hipnotizada.
+ No reino tem quatro vilas {vila do fogo, da terra, do vento e do gelo} e uma rainha comanda 
